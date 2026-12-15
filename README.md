@@ -29,3 +29,9 @@ OUTPUT_DIR=./test-output bun run main.ts
 ---
 
 Built for [make.fun](https://make.fun) — referral: `x90fkarn`
+
+![make.fun](https://make.fun/badge/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5.svg)
+![rank](https://make.fun/badge/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5/xomgenit/friday-deploy-pain-dec15/rank.svg)
+![reward](https://make.fun/badge/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5/xomgenit/friday-deploy-pain-dec15/reward.svg)
+
+Bounty: https://make.fun/bounty/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5
